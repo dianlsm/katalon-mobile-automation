@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_E2E_Checkout_Empty_Form</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b24e4d49-e2f4-4eb1-aeb8-ed2705359fc1</testCaseGuid>
+</TestCaseEntity>

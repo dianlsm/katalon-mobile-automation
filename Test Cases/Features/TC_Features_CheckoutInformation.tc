@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Features_CheckoutInformation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3910ca9e-8a0f-48fe-a85a-5bf79dbeb8f0</testCaseGuid>
+</TestCaseEntity>
